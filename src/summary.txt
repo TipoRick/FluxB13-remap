@@ -1,0 +1,2465 @@
+Summary for flux-b13-b39named.jar
+Decompiled with CFR 0.152
+
+
+net.minecraft.client.gui.stream.GuiTwitchUserMode
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.entity.monster.EntitySkeleton
+----------------------------
+
+method0(net.minecraft.world.DifficultyInstance net.minecraft.entity.passive.IAnimals )
+  Unable to fully structure code
+
+
+net.minecraft.network.NetworkSystem
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.block.BlockPortal
+----------------------------
+
+shouldSideBeRendered(net.minecraft.world.IBlockAccess net.minecraft.util.BlockPos net.minecraft.util.EnumFacing )
+  Unable to fully structure code
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.crash.CrashReport
+----------------------------
+
+makeCategoryDepth(java.lang.String int )
+  Unable to fully structure code
+
+
+net.minecraft.entity.ai.EntityAIEatGrass
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.renderer.EntityRenderer
+----------------------------
+
+renderStreamIndicator(float )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+renderWorld(float long )
+  Unable to fully structure code
+
+
+net.minecraft.block.BlockNote
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+today.flux.misc.Class122
+----------------------------
+
+method90(java.util.Properties java.lang.String )
+  Unable to fully structure code
+method92(net.minecraft.client.renderer.block.model.BakedQuad net.minecraft.block.Block net.minecraft.world.IBlockAccess net.minecraft.util.BlockPos org.yaml.snakeyaml.Yaml$2 )
+  Unable to fully structure code
+
+
+net.minecraft.world.gen.structure.StructureStrongholdPieces$PortalRoom
+----------------------------
+
+addComponentParts(net.minecraft.world.World java.util.Random net.minecraft.world.gen.structure.StructureBoundingBox )
+  Unable to fully structure code
+
+
+net.minecraft.block.BlockCocoa
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.gen.structure.StructureStrongholdPieces$ChestCorridor
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.renderer.chunk.ChunkRenderDispatcher
+----------------------------
+
+updateChunkLater(net.minecraft.client.renderer.chunk.RenderChunk )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [3[CATCHBLOCK]], but top level block is 2[TRYBLOCK]
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+today.flux.misc.Class264
+----------------------------
+
+method138()
+  Loose catch block
+
+
+net.minecraft.client.gui.GuiScreenResourcePacks
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.entity.monster.EntityEnderman$AIFindPlayer
+----------------------------
+
+updateTask()
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+net.minecraft.client.gui.GuiMainMenu
+----------------------------
+
+initGui()
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.inventory.ContainerWorkbench
+----------------------------
+
+transferStackInSlot(net.minecraft.entity.player.EntityPlayer int )
+  Unable to fully structure code
+
+
+net.minecraft.client.renderer.tileentity.TileEntityRendererDispatcher
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.network.LanServerDetector$ThreadLanServerFind
+----------------------------
+
+run()
+  Unable to fully structure code
+
+
+net.minecraft.client.gui.GuiEnchantment
+----------------------------
+
+updateScreen()
+  Unable to fully structure code
+drawGuiContainerBackgroundLayer(float int int )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.realms.RealmsServerStatusPinger
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.gui.inventory.GuiContainerCreative
+----------------------------
+
+setCurrentCreativeTab(net.minecraft.creativetab.CreativeTabs )
+  Unable to fully structure code
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.renderer.WorldRenderer
+----------------------------
+
+putColorRGB_F(float float float int )
+  Unable to fully structure code
+
+
+net.minecraft.block.BlockLog
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.entity.item.EntityItem
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.block.BlockPistonBase
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.renderer.texture.Stitcher$Slot
+----------------------------
+
+addSlot(net.minecraft.client.renderer.texture.Stitcher$Holder )
+  Unable to fully structure code
+
+
+net.minecraft.world.gen.layer.GenLayerHills
+----------------------------
+
+getInts(int int int int )
+  Unable to fully structure code
+
+
+today.flux.gui.Class359
+----------------------------
+
+method189(today.flux.misc.Class3076 )
+  Unable to fully structure code
+
+
+net.minecraft.world.gen.layer.GenLayerAddMushroomIsland
+----------------------------
+
+getInts(int int int int )
+  Unable to fully structure code
+
+
+net.minecraft.client.multiplayer.GuiConnecting
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.block.BlockBed
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.renderer.Tessellator
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.util.HttpUtil$1
+----------------------------
+
+run()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [2[TRYBLOCK]], but top level block is 11[WHILELOOP]
+
+
+net.minecraft.client.network.OldServerPinger
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.block.BlockLever
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.entity.projectile.EntityArrow
+----------------------------
+
+onCollideWithPlayer(net.minecraft.entity.player.EntityPlayer )
+  Unable to fully structure code
+
+
+net.minecraft.client.renderer.texture.TextureManager
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.resources.ResourcePackListEntryDefault
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.tileentity.TileEntityBrewingStand
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.entity.monster.EntityIronGolem
+----------------------------
+
+applyEntityAttributes()
+  Unable to fully structure code
+
+
+net.minecraft.util.EnumFacing$1
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.block.BlockReed
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.util.CryptManager
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.particle.EntityLargeExplodeFX
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.gui.GuiPlayerTabOverlay
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.init.Items
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.resources.ResourcePackListEntry
+----------------------------
+
+drawEntry(int int int int int int int boolean )
+  Unable to fully structure code
+
+
+net.minecraft.command.server.CommandTeleport
+----------------------------
+
+processCommand(net.minecraft.command.ICommandSender java.lang.String[] )
+  Unable to fully structure code
+
+
+net.minecraft.client.gui.GuiScreenDemo
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.block.BlockRailPowered
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+onNeighborChangedInternal(net.minecraft.world.World net.minecraft.util.BlockPos net.minecraft.block.state.IBlockState net.minecraft.block.Block )
+  Unable to fully structure code
+
+
+net.minecraft.server.management.PlayerManager
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.block.BlockRedSandstone
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.entity.EntityTrackerEntry
+----------------------------
+
+updatePlayerList(java.util.List )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.stream.BroadcastController
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.stats.StatisticsFile
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.network.status.server.S00PacketServerInfo
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.entity.projectile.EntityThrowable
+----------------------------
+
+onUpdate()
+  Unable to fully structure code
+
+
+net.minecraft.client.renderer.block.model.FaceBakery
+----------------------------
+
+getFacingFromVertexData(int[] )
+  Unable to fully structure code
+
+
+net.minecraft.world.biome.BiomeGenHills
+----------------------------
+
+genTerrainBlocks(net.minecraft.world.World java.util.Random net.minecraft.world.chunk.ChunkPrimer int int double )
+  Unable to fully structure code
+
+
+net.minecraft.world.gen.layer.GenLayerDeepOcean
+----------------------------
+
+getInts(int int int int )
+  Unable to fully structure code
+
+
+net.minecraft.client.renderer.BlockRendererDispatcher
+----------------------------
+
+renderBlock(net.minecraft.block.state.IBlockState net.minecraft.util.BlockPos net.minecraft.world.IBlockAccess net.minecraft.client.renderer.WorldRenderer )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+
+
+net.minecraft.entity.effect.EntityLightningBolt
+----------------------------
+
+entityInit()
+  Unable to fully structure code
+
+
+today.flux.misc.Class882
+----------------------------
+
+onEvent1275(today.flux.event.ChatSendEvent )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [4[CATCHBLOCK], 1[TRYBLOCK]], but top level block is 3[TRYBLOCK]
+
+
+net.minecraft.block.BlockEndPortalFrame
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.command.CommandFill
+----------------------------
+
+processCommand(net.minecraft.command.ICommandSender java.lang.String[] )
+  Unable to fully structure code
+
+
+net.minecraft.potion.PotionHelper
+----------------------------
+
+applyIngredient(int java.lang.String )
+  Unable to fully structure code
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+parsePotionEffects(java.lang.String int int int )
+  Unable to fully structure code
+
+
+net.minecraft.item.ItemDye
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.gen.feature.WorldGenDungeons
+----------------------------
+
+generate(net.minecraft.world.World java.util.Random net.minecraft.util.BlockPos )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.block.BlockCactus
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.realms.RealmsBridge
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.block.BlockSapling
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+grow(net.minecraft.world.World net.minecraft.util.BlockPos net.minecraft.block.state.IBlockState java.util.Random )
+  Unable to fully structure code
+
+
+net.minecraft.client.model.ModelEnderMite
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.renderer.block.model.ItemTransformVec3f$Deserializer
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+org.yaml.snakeyaml.reader.StreamReader
+----------------------------
+
+forward(int )
+  Unable to fully structure code
+
+
+net.minecraft.command.server.CommandListPlayers
+----------------------------
+
+processCommand(net.minecraft.command.ICommandSender java.lang.String[] )
+  Unable to fully structure code
+
+
+net.minecraft.world.gen.structure.StructureVillagePieces$Path
+----------------------------
+
+buildComponent(net.minecraft.world.gen.structure.StructureComponent java.util.List java.util.Random )
+  Unable to fully structure code
+
+
+net.minecraft.world.SpawnerAnimals
+----------------------------
+
+findChunksForSpawning(net.minecraft.world.WorldServer boolean boolean boolean )
+  Unable to fully structure code
+
+
+org.yaml.snakeyaml.reader.UnicodeReader
+----------------------------
+
+init()
+  Unable to fully structure code
+
+
+today.flux.misc.Class1317
+----------------------------
+
+method762(double[] net.minecraft.util.BlockPos double double[] )
+  Unable to fully structure code
+
+
+net.minecraft.world.gen.structure.MapGenStructure
+----------------------------
+
+func_175797_c(net.minecraft.util.BlockPos )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [0[DOLOOP]], but top level block is 2[DOLOOP]
+
+
+org.yaml.snakeyaml.parser.ParserImpl
+----------------------------
+
+parseNode(boolean boolean )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+net.minecraft.client.settings.GameSettings$2
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+today.flux.module.implement.Render.Projectile
+----------------------------
+
+onEvent2897(today.flux.event.WorldRenderEvent )
+  Unable to fully structure code
+
+
+org.yaml.snakeyaml.emitter.Emitter
+----------------------------
+
+writeDoubleQuoted(java.lang.String boolean )
+  Unable to fully structure code
+analyzeScalar(java.lang.String )
+  Unable to fully structure code
+writeFolded(java.lang.String boolean )
+  Unable to fully structure code
+writePlain(java.lang.String boolean )
+  Unable to fully structure code
+
+
+net.minecraft.client.gui.stream.GuiStreamUnavailable
+----------------------------
+
+actionPerformed(net.minecraft.client.gui.GuiButton )
+  Unable to fully structure code
+
+
+net.minecraft.entity.ai.EntityAIVillagerInteract
+----------------------------
+
+updateTask()
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+today.flux.module.implement.Movement.Speed
+----------------------------
+
+method1011(today.flux.event.MoveEvent double )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+net.minecraft.tileentity.TileEntityFurnace
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+today.flux.misc.Class1440
+----------------------------
+
+method1017(com.google.gson.JsonObject )
+  Unable to fully structure code
+
+
+org.yaml.snakeyaml.scanner.ScannerImpl
+----------------------------
+
+scanToNextToken()
+  Unable to fully structure code
+
+
+net.minecraft.block.BlockNetherWart
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+org.yaml.snakeyaml.constructor.Constructor$ConstructMapping
+----------------------------
+
+constructJavaBean2ndStep(org.yaml.snakeyaml.nodes.MappingNode java.lang.Object )
+  Unable to fully structure code
+
+
+net.minecraft.world.gen.structure.StructureOceanMonumentPieces$MonumentBuilding
+----------------------------
+
+func_175836_a(java.util.Random )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: CONTINUE without a while class org.benf.cfr.reader.bytecode.analysis.parse.statement.IfStatement
+
+
+net.minecraft.client.renderer.tileentity.TileEntityBannerRenderer
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.util.EntitySelectors
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.gui.GuiOptions
+----------------------------
+
+initGui()
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+net.minecraft.block.BlockButton
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.block.BlockBrewingStand
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.gen.feature.WorldGenForest
+----------------------------
+
+generate(net.minecraft.world.World java.util.Random net.minecraft.util.BlockPos )
+  Unable to fully structure code
+
+
+net.minecraft.tileentity.TileEntityBeacon
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.stream.ChatController$ChatChannelListener
+----------------------------
+
+func_176032_a(java.lang.String )
+  Unable to fully structure code
+
+
+net.minecraft.util.ChatComponentProcessor
+----------------------------
+
+processComponent(net.minecraft.command.ICommandSender net.minecraft.util.IChatComponent net.minecraft.entity.Entity )
+  Unable to fully structure code
+
+
+net.minecraft.tileentity.TileEntityEnchantmentTable
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.entity.ai.EntityAIArrowAttack
+----------------------------
+
+updateTask()
+  Unable to fully structure code
+
+
+net.minecraft.client.particle.EffectRenderer
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.gui.GuiVideoSettings
+----------------------------
+
+method1846(int int )
+  Unable to fully structure code
+
+
+net.minecraft.util.ChatAllowedCharacters
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.network.NetHandlerPlayServer
+----------------------------
+
+processCreativeInventoryAction(net.minecraft.network.play.client.C10PacketCreativeInventoryAction )
+  Unable to fully structure code
+
+
+org.yaml.snakeyaml.Yaml$2
+----------------------------
+
+method1868(java.util.List )
+  Unable to fully structure code
+method1870(net.minecraft.client.renderer.block.model.BakedQuad )
+  Unable to fully structure code
+
+
+net.minecraft.client.audio.SoundManager
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.renderer.block.model.FaceBakery$1
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.entity.monster.EntityEnderman
+----------------------------
+
+attackEntityFrom(net.minecraft.util.DamageSource float )
+  Unable to fully structure code
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.gen.structure.StructureOceanMonumentPieces$SimpleRoom
+----------------------------
+
+addComponentParts(net.minecraft.world.World java.util.Random net.minecraft.world.gen.structure.StructureBoundingBox )
+  Unable to fully structure code
+
+
+net.minecraft.world.gen.layer.GenLayerEdge
+----------------------------
+
+getInts(int int int int )
+  Unable to fully structure code
+getIntsHeatIce(int int int int )
+  Unable to fully structure code
+
+
+net.minecraft.util.RegistrySimple
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.resources.SimpleReloadableResourceManager
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.gui.achievement.GuiAchievements
+----------------------------
+
+drawScreen(int int float )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.gui.GuiMerchant$MerchantButton
+----------------------------
+
+drawButton(net.minecraft.client.Minecraft int int )
+  Unable to fully structure code
+
+
+net.minecraft.entity.ai.EntityAIHarvestFarmland
+----------------------------
+
+resetTask()
+  Unable to fully structure code
+
+
+net.minecraft.world.World
+----------------------------
+
+updateEntityWithOptionalForce(net.minecraft.entity.Entity boolean )
+  Unable to fully structure code
+
+
+net.minecraft.entity.monster.EntityPigZombie
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.gui.inventory.GuiContainer
+----------------------------
+
+mouseClicked(int int int )
+  Unable to fully structure code
+mouseReleased(int int int )
+  Unable to fully structure code
+
+
+net.minecraft.client.resources.Locale
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.util.ChatComponentTranslation
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.gen.feature.WorldGenTaiga1
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+generate(net.minecraft.world.World java.util.Random net.minecraft.util.BlockPos )
+  Unable to fully structure code
+
+
+net.minecraft.block.BlockVine
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.inventory.InventoryMerchant
+----------------------------
+
+clear()
+  Unable to fully structure code
+
+
+net.minecraft.client.entity.EntityPlayerSP
+----------------------------
+
+onUpdate()
+  Unable to fully structure code
+onLivingUpdate()
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+net.minecraft.client.model.ModelHorse
+----------------------------
+
+render(net.minecraft.entity.Entity float float float float float float )
+  Unable to fully structure code
+
+
+net.minecraft.world.WorldProvider
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.server.integrated.IntegratedServer
+----------------------------
+
+shareToLAN(net.minecraft.world.WorldSettings$GameType boolean )
+  Unable to fully structure code
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.renderer.texture.TextureMap
+----------------------------
+
+loadTexture(net.minecraft.client.resources.IResourceManager )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.entity.projectile.EntityFishHook
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.shader.ShaderUniform
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.gen.structure.StructureOceanMonumentPieces$Piece
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.inventory.ContainerRepair
+----------------------------
+
+transferStackInSlot(net.minecraft.entity.player.EntityPlayer int )
+  Unable to fully structure code
+updateItemName(java.lang.String )
+  Unable to fully structure code
+
+
+net.minecraft.entity.Entity
+----------------------------
+
+writeEntityToNBT(net.minecraft.nbt.NBTTagCompound )
+  Unable to fully structure code
+setPositionAndUpdate(double double double )
+  Unable to fully structure code
+
+
+net.minecraft.stats.StatList
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.gui.GuiButton
+----------------------------
+
+drawButton(net.minecraft.client.Minecraft int int )
+  Unable to fully structure code
+
+
+net.minecraft.entity.EntityLivingBase
+----------------------------
+
+resetPotionEffectMetadata()
+  Unable to fully structure code
+attackEntityFrom(net.minecraft.util.DamageSource float )
+  Unable to fully structure code
+fall(float float )
+  Unable to fully structure code
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.renderer.texture.TextureUtil
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.multiplayer.ServerAddress
+----------------------------
+
+fromString(java.lang.String )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+net.minecraft.block.BlockStoneSlab
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.entity.ai.EntityAIFindEntityNearest
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.profiler.Profiler
+----------------------------
+
+endStartSection(java.lang.String )
+  Unable to fully structure code
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.resources.FoliageColorReloadListener
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.gen.structure.StructureStrongholdPieces
+----------------------------
+
+func_175955_b(net.minecraft.world.gen.structure.StructureStrongholdPieces$Stairs2 java.util.List java.util.Random int int int net.minecraft.util.EnumFacing int )
+  Unable to fully structure code
+
+
+net.minecraft.network.NetworkManager
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.GameRules$Value
+----------------------------
+
+setValue(java.lang.String )
+  Unable to fully structure code
+
+
+net.minecraft.tileentity.TileEntityDispenser
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.gui.stream.GuiStreamOptions
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+actionPerformed(net.minecraft.client.gui.GuiButton )
+  Unable to fully structure code
+
+
+net.minecraft.block.BlockQuartz
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.server.management.ServerConfigurationManager
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+recreatePlayerEntity(net.minecraft.entity.player.EntityPlayerMP int boolean )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+net.minecraft.block.BlockNewLog
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.renderer.entity.RenderItem
+----------------------------
+
+renderItemModelForEntity(net.minecraft.item.ItemStack net.minecraft.entity.EntityLivingBase net.minecraft.client.renderer.block.model.ItemCameraTransforms$TransformType )
+  Unable to fully structure code
+
+
+net.minecraft.network.play.client.C08PacketPlayerBlockPlacement
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.tileentity.MobSpawnerBaseLogic$WeightedRandomMinecart
+----------------------------
+
+<init>(net.minecraft.tileentity.MobSpawnerBaseLogic net.minecraft.nbt.NBTTagCompound java.lang.String int )
+  Unable to fully structure code
+
+
+net.minecraft.server.management.PlayerProfileCache
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.stream.ChatController$1
+----------------------------
+
+chatInitializationCallback(tv.twitch.ErrorCode )
+  Unable to fully structure code
+chatShutdownCallback(tv.twitch.ErrorCode )
+  Unable to fully structure code
+
+
+net.minecraft.block.BlockTorch
+----------------------------
+
+checkForDrop(net.minecraft.world.World net.minecraft.util.BlockPos net.minecraft.block.state.IBlockState )
+  Unable to fully structure code
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+today.flux.module.implement.Combat.Velocity
+----------------------------
+
+onEvent2634(today.flux.event.PacketReceiveEvent )
+  Unable to fully structure code
+
+
+net.minecraft.client.gui.GuiLockIconButton
+----------------------------
+
+drawButton(net.minecraft.client.Minecraft int int )
+  Unable to fully structure code
+
+
+net.minecraft.client.renderer.vertex.VertexFormat
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.renderer.chunk.CompiledChunk
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.entity.ai.EntityAIFindEntityNearestPlayer
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.renderer.tileentity.TileEntitySpecialRenderer
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.particle.EntitySpellParticleFX
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.stream.TwitchStream
+----------------------------
+
+func_152935_j()
+  Unable to fully structure code
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.gen.structure.MapGenVillage
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.gui.ScreenChatOptions
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.biome.BiomeGenBase
+----------------------------
+
+genTerrainBlocks(net.minecraft.world.World java.util.Random net.minecraft.world.chunk.ChunkPrimer int int double )
+  Unable to fully structure code
+
+
+net.minecraft.client.gui.inventory.GuiBeacon
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.gen.feature.WorldGenSwamp
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.gui.FontRenderer
+----------------------------
+
+splitStringWidth(java.lang.String int )
+  Unable to fully structure code
+trimStringToWidth(java.lang.String int )
+  Unable to fully structure code
+readGlyphSizes()
+  Unable to fully structure code
+trimStringToWidth(java.lang.String int boolean )
+  Unable to fully structure code
+renderStringAtPos(java.lang.String boolean )
+  Unable to fully structure code
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.item.ItemFireworkCharge
+----------------------------
+
+addExplosionInfo(net.minecraft.nbt.NBTTagCompound java.util.List )
+  Unable to fully structure code
+
+
+net.minecraft.world.WorldServer
+----------------------------
+
+func_175712_a(net.minecraft.world.gen.structure.StructureBoundingBox boolean )
+  Unable to fully structure code
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.init.Bootstrap$7
+----------------------------
+
+dispenseStack(net.minecraft.dispenser.IBlockSource net.minecraft.item.ItemStack )
+  Unable to fully structure code
+
+
+net.minecraft.block.BlockHopper
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.gui.GuiRepair
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.inventory.ContainerPlayer
+----------------------------
+
+transferStackInSlot(net.minecraft.entity.player.EntityPlayer int )
+  Unable to fully structure code
+
+
+net.minecraft.block.BlockDynamicLiquid
+----------------------------
+
+updateTick(net.minecraft.world.World net.minecraft.util.BlockPos net.minecraft.block.state.IBlockState java.util.Random )
+  Unable to fully structure code
+tryFlowInto(net.minecraft.world.World net.minecraft.util.BlockPos net.minecraft.block.state.IBlockState int )
+  Unable to fully structure code
+
+
+net.minecraft.world.chunk.storage.AnvilChunkLoader
+----------------------------
+
+writeNextIO()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [3[CATCHBLOCK]], but top level block is 2[TRYBLOCK]
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.tileentity.TileEntity
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.entity.EntityTracker
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.gen.feature.WorldGenSavannaTree
+----------------------------
+
+generate(net.minecraft.world.World java.util.Random net.minecraft.util.BlockPos )
+  Unable to fully structure code
+
+
+net.minecraft.client.renderer.tileentity.TileEntitySkullRenderer
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+renderSkull(float float float net.minecraft.util.EnumFacing float int com.mojang.authlib.GameProfile int )
+  Unable to fully structure code
+
+
+net.minecraft.client.gui.inventory.GuiBeacon$Button
+----------------------------
+
+drawButton(net.minecraft.client.Minecraft int int )
+  Unable to fully structure code
+
+
+net.minecraft.client.renderer.tileentity.TileEntityChestRenderer
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.command.CommandHandler
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.util.FoodStats
+----------------------------
+
+onUpdate(net.minecraft.entity.player.EntityPlayer )
+  Unable to fully structure code
+
+
+net.minecraft.client.shader.ShaderManager
+----------------------------
+
+parseSampler(com.google.gson.JsonElement )
+  Unable to fully structure code
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.gui.GuiIngame
+----------------------------
+
+renderGameOverlay(float )
+  Unable to fully structure code
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.gui.achievement.GuiStats$Stats
+----------------------------
+
+func_148132_a(int int )
+  Unable to fully structure code
+
+
+net.minecraft.command.CommandReplaceItem
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.gen.NoiseGeneratorSimplex
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.renderer.culling.ClippingHelperImpl
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.entity.item.EntityArmorStand
+----------------------------
+
+interactAt(net.minecraft.entity.player.EntityPlayer net.minecraft.util.Vec3 )
+  Unable to fully structure code
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.block.BlockCake
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.block.BlockFlowerPot
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.gen.feature.WorldGenTrees
+----------------------------
+
+generate(net.minecraft.world.World java.util.Random net.minecraft.util.BlockPos )
+  Unable to fully structure code
+
+
+net.minecraft.client.renderer.texture.SimpleTexture
+----------------------------
+
+loadTexture(net.minecraft.client.resources.IResourceManager )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [3[CATCHBLOCK]], but top level block is 2[TRYBLOCK]
+
+
+net.minecraft.inventory.ContainerBeacon
+----------------------------
+
+transferStackInSlot(net.minecraft.entity.player.EntityPlayer int )
+  Unable to fully structure code
+
+
+net.minecraft.client.resources.DefaultPlayerSkin
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.gui.GuiSlot
+----------------------------
+
+bindAmountScrolled()
+  Unable to fully structure code
+
+
+net.minecraft.client.resources.model.ModelBakery
+----------------------------
+
+loadModel(net.minecraft.util.ResourceLocation )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+getModelBlockDefinition(net.minecraft.util.ResourceLocation )
+  Loose catch block
+
+
+net.minecraft.client.gui.GuiScreenBook
+----------------------------
+
+actionPerformed(net.minecraft.client.gui.GuiButton )
+  Unable to fully structure code
+addNewPage()
+  Unable to fully structure code
+
+
+net.minecraft.world.chunk.Chunk
+----------------------------
+
+generateSkylightMap()
+  Unable to fully structure code
+populateChunk(net.minecraft.world.chunk.IChunkProvider net.minecraft.world.chunk.IChunkProvider int int )
+  Unable to fully structure code
+setBlockState(net.minecraft.util.BlockPos net.minecraft.block.state.IBlockState )
+  Unable to fully structure code
+
+
+net.minecraft.world.gen.feature.WorldGenLakes
+----------------------------
+
+generate(net.minecraft.world.World java.util.Random net.minecraft.util.BlockPos )
+  Unable to fully structure code
+
+
+net.minecraft.client.gui.GuiUtilRenderComponents
+----------------------------
+
+func_178908_a(net.minecraft.util.IChatComponent int net.minecraft.client.gui.FontRenderer boolean boolean )
+  Unable to fully structure code
+
+
+net.minecraft.entity.ai.RandomPositionGenerator
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+findRandomTargetBlock(net.minecraft.entity.EntityCreature int int net.minecraft.util.Vec3 )
+  Unable to fully structure code
+
+
+net.minecraft.inventory.ContainerBrewingStand
+----------------------------
+
+transferStackInSlot(net.minecraft.entity.player.EntityPlayer int )
+  Unable to fully structure code
+
+
+net.minecraft.world.gen.structure.StructureNetherBridgePieces$Piece
+----------------------------
+
+func_175871_a(net.minecraft.world.gen.structure.StructureNetherBridgePieces$Start java.util.List java.util.List java.util.Random int int int net.minecraft.util.EnumFacing int )
+  Unable to fully structure code
+
+
+net.minecraft.client.stream.BroadcastController$1
+----------------------------
+
+loginCallback(tv.twitch.ErrorCode tv.twitch.broadcast.ChannelInfo )
+  Unable to fully structure code
+requestAuthTokenCallback(tv.twitch.ErrorCode tv.twitch.AuthToken )
+  Unable to fully structure code
+
+
+net.minecraft.world.storage.MapStorage
+----------------------------
+
+loadData(java.lang.Class java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [0[TRYBLOCK], 3[CATCHBLOCK]], but top level block is 2[TRYBLOCK]
+
+
+net.minecraft.inventory.Container
+----------------------------
+
+mergeItemStack(net.minecraft.item.ItemStack int int boolean )
+  Unable to fully structure code
+
+
+net.minecraft.world.storage.WorldInfo
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+today.flux.module.implement.Command.PresetCmd
+----------------------------
+
+method2398(java.lang.String[] )
+  Unable to fully structure code
+
+
+net.minecraft.client.gui.GuiCustomizeWorldScreen
+----------------------------
+
+actionPerformed(net.minecraft.client.gui.GuiButton )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+net.minecraft.client.renderer.OpenGlHelper
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+today.flux.gui.Class1783
+----------------------------
+
+method2404()
+  Unable to fully structure code
+
+
+net.minecraft.entity.passive.EntityHorse
+----------------------------
+
+method2413(net.minecraft.world.DifficultyInstance net.minecraft.entity.passive.IAnimals )
+  Unable to fully structure code
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.gui.ServerListEntryNormal
+----------------------------
+
+drawEntry(int int int int int int int boolean )
+  Unable to fully structure code
+
+
+net.minecraft.tileentity.TileEntityBanner
+----------------------------
+
+setItemValues(net.minecraft.item.ItemStack )
+  Unable to fully structure code
+
+
+net.minecraft.world.biome.BiomeGenMesa
+----------------------------
+
+genTerrainBlocks(net.minecraft.world.World java.util.Random net.minecraft.world.chunk.ChunkPrimer int int double )
+  Unable to fully structure code
+
+
+net.minecraft.client.audio.SoundHandler
+----------------------------
+
+loadSoundResource(net.minecraft.util.ResourceLocation net.minecraft.client.audio.SoundList )
+  Loose catch block
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.renderer.tileentity.TileEntityBeaconRenderer
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.block.BlockPistonExtension
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.entity.item.EntityMinecart
+----------------------------
+
+readEntityFromNBT(net.minecraft.nbt.NBTTagCompound )
+  Unable to fully structure code
+func_180460_a(net.minecraft.util.BlockPos net.minecraft.block.state.IBlockState )
+  Unable to fully structure code
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.entity.monster.EntityGuardian
+----------------------------
+
+applyEntityAttributes()
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+net.minecraft.block.BlockGrass
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.nbt.JsonToNBT$Primitive
+----------------------------
+
+parse()
+  Unable to fully structure code
+
+
+net.minecraft.block.BlockRail
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.block.BlockSand
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.entity.ai.EntityAIControlledByPlayer
+----------------------------
+
+startExecuting()
+  Unable to fully structure code
+
+
+net.minecraft.entity.player.EntityPlayerMP
+----------------------------
+
+removeExperienceLevel(int )
+  Unable to fully structure code
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.block.BlockWoodSlab
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.gen.feature.WorldGenMegaPineTree
+----------------------------
+
+func_150541_c(net.minecraft.world.World int int int int java.util.Random )
+  Unable to fully structure code
+
+
+net.minecraft.block.BlockTallGrass
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.entity.monster.EntityZombie
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.block.BlockAnvil
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.item.ItemReed
+----------------------------
+
+onItemUse(net.minecraft.item.ItemStack net.minecraft.entity.player.EntityPlayer net.minecraft.world.World net.minecraft.util.BlockPos net.minecraft.util.EnumFacing float float float )
+  Unable to fully structure code
+
+
+net.minecraft.client.renderer.EnumFaceDirection$Constants
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.entity.boss.EntityDragon
+----------------------------
+
+applyEntityAttributes()
+  Unable to fully structure code
+
+
+net.minecraft.entity.boss.EntityWither
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.server.network.NetHandlerLoginServer
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.entity.EntityCreature
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.gui.GuiControls
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.gen.feature.WorldGenBlockBlob
+----------------------------
+
+generate(net.minecraft.world.World java.util.Random net.minecraft.util.BlockPos )
+  Unable to fully structure code
+
+
+net.minecraft.scoreboard.Scoreboard
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.block.BlockFarmland
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.gen.feature.WorldGenBigMushroom
+----------------------------
+
+generate(net.minecraft.world.World java.util.Random net.minecraft.util.BlockPos )
+  Unable to fully structure code
+
+
+net.minecraft.client.renderer.texture.Stitcher
+----------------------------
+
+expandAndAllocateSlot(net.minecraft.client.renderer.texture.Stitcher$Holder )
+  Unable to fully structure code
+
+
+net.minecraft.client.resources.data.TextureMetadataSectionSerializer
+----------------------------
+
+deserialize(com.google.gson.JsonElement java.lang.reflect.Type com.google.gson.JsonDeserializationContext )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [0[TRYBLOCK], 3[CATCHBLOCK]], but top level block is 2[TRYBLOCK]
+
+
+net.minecraft.inventory.ContainerEnchantment
+----------------------------
+
+transferStackInSlot(net.minecraft.entity.player.EntityPlayer int )
+  Unable to fully structure code
+
+
+net.minecraft.entity.passive.EntitySquid
+----------------------------
+
+onLivingUpdate()
+  Unable to fully structure code
+
+
+net.minecraft.util.StatCollector
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+today.flux.gui.altMgr.AltStorage
+----------------------------
+
+method2773(java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+method2783()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+method2785()
+  Unable to fully structure code
+
+
+net.minecraft.server.MinecraftServer
+----------------------------
+
+k()
+  Loose catch block
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.Minecraft
+----------------------------
+
+initStream()
+  Unable to fully structure code
+displayInGameMenu()
+  Unable to fully structure code
+toggleFullscreen()
+  Unable to fully structure code
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.renderer.WorldRenderer$2
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.entity.passive.EntityVillager
+----------------------------
+
+applyEntityAttributes()
+  Unable to fully structure code
+getDisplayName()
+  Unable to fully structure code
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+today.flux.misc.Class2325
+----------------------------
+
+method2846()
+  Unable to fully structure code
+
+
+net.minecraft.entity.EntityLiving
+----------------------------
+
+getArmorItemForSlot(int int )
+  Handled duff style switch with additional control
+updateAITasks()
+  Unable to fully structure code
+updateEquipmentIfNeeded(net.minecraft.entity.item.EntityItem )
+  Unable to fully structure code
+
+
+net.minecraft.world.storage.SaveHandler
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.item.crafting.ShapedRecipes
+----------------------------
+
+checkMatch(net.minecraft.inventory.InventoryCrafting int int boolean )
+  Unable to fully structure code
+
+
+net.minecraft.world.chunk.storage.RegionFile
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.model.ModelSilverfish
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.gui.GuiTextField
+----------------------------
+
+drawTextBox()
+  Unable to fully structure code
+mouseClicked(int int int )
+  Unable to fully structure code
+
+
+net.minecraft.item.ItemMap
+----------------------------
+
+updateMapData(net.minecraft.world.World net.minecraft.entity.Entity net.minecraft.world.storage.MapData )
+  Unable to fully structure code
+
+
+net.minecraft.client.settings.GameSettings
+----------------------------
+
+setOptionValue(net.minecraft.client.settings.GameSettings$Options int )
+  Unable to fully structure code
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+method2907()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 8[WHILELOOP]
+method2911()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [4[CATCHBLOCK], 1[TRYBLOCK]], but top level block is 3[TRYBLOCK]
+
+
+net.minecraft.scoreboard.ServerScoreboard
+----------------------------
+
+setObjectiveInDisplaySlot(int net.minecraft.scoreboard.ScoreObjective )
+  Unable to fully structure code
+
+
+net.minecraft.client.renderer.entity.RenderManager
+----------------------------
+
+doRenderEntity(net.minecraft.entity.Entity double double double float float boolean )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [8[CATCHBLOCK]], but top level block is 4[TRYBLOCK]
+
+
+net.minecraft.world.gen.structure.StructureStrongholdPieces$RoomCrossing
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+addComponentParts(net.minecraft.world.World java.util.Random net.minecraft.world.gen.structure.StructureBoundingBox )
+  Unable to fully structure code
+
+
+net.minecraft.block.BlockPrismarine
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.network.ThreadQuickExitException
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+today.flux.misc.Class2588
+----------------------------
+
+method2967(int int int )
+  Unable to fully structure code
+method2974()
+  Unable to fully structure code
+
+
+net.minecraft.client.stream.ChatController
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.gui.GuiScreenBook$NextPageButton
+----------------------------
+
+drawButton(net.minecraft.client.Minecraft int int )
+  Unable to fully structure code
+
+
+net.minecraft.command.server.CommandScoreboard
+----------------------------
+
+setTeamOption(net.minecraft.command.ICommandSender java.lang.String[] int )
+  Unable to fully structure code
+
+
+net.minecraft.client.gui.GuiSelectWorld
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.gui.GuiNewChat
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.util.IChatComponent$Serializer
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.entity.item.EntityFallingBlock
+----------------------------
+
+entityInit()
+  Unable to fully structure code
+
+
+net.minecraft.server.management.UserList
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.block.BlockStairs
+----------------------------
+
+func_176306_h(net.minecraft.world.IBlockAccess net.minecraft.util.BlockPos )
+  Unable to fully structure code
+func_176304_i(net.minecraft.world.IBlockAccess net.minecraft.util.BlockPos )
+  Unable to fully structure code
+
+
+net.minecraft.client.renderer.vertex.DefaultVertexFormats
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.gen.structure.StructureVillagePieces$House2
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.realms.RealmsDefaultVertexFormat
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.gen.feature.WorldGenTaiga2
+----------------------------
+
+generate(net.minecraft.world.World java.util.Random net.minecraft.util.BlockPos )
+  Unable to fully structure code
+
+
+net.minecraft.world.biome.BiomeGenTaiga
+----------------------------
+
+genTerrainBlocks(net.minecraft.world.World java.util.Random net.minecraft.world.chunk.ChunkPrimer int int double )
+  Unable to fully structure code
+
+
+net.minecraft.inventory.InventoryHelper
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.gen.structure.StructureVillagePieces
+----------------------------
+
+func_176067_c(net.minecraft.world.gen.structure.StructureVillagePieces$Start java.util.List java.util.Random int int int net.minecraft.util.EnumFacing int )
+  Unable to fully structure code
+
+
+net.minecraft.block.BlockStoneBrick
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.block.BlockRedstoneWire
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.gen.structure.ComponentScatteredFeaturePieces$JunglePyramid
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.block.BlockBanner
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.item.ItemStack
+----------------------------
+
+getTooltip(net.minecraft.entity.player.EntityPlayer boolean )
+  Unable to fully structure code
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.gen.structure.StructureNetherBridgePieces$NetherStalkRoom
+----------------------------
+
+addComponentParts(net.minecraft.world.World java.util.Random net.minecraft.world.gen.structure.StructureBoundingBox )
+  Unable to fully structure code
+
+
+today.flux.misc.Class2807
+----------------------------
+
+method3184()
+  Unable to fully structure code
+
+
+net.minecraft.client.renderer.texture.TextureAtlasSprite
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.resources.ResourcePackRepository
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.block.BlockTrapDoor
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.ColorizerFoliage
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.world.gen.structure.StructureMineshaftPieces$Corridor
+----------------------------
+
+<init>(int java.util.Random net.minecraft.world.gen.structure.StructureBoundingBox net.minecraft.util.EnumFacing )
+  Unable to fully structure code
+buildComponent(net.minecraft.world.gen.structure.StructureComponent java.util.List java.util.Random )
+  Unable to fully structure code
+
+
+net.minecraft.client.gui.GuiWinGame
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.util.ScreenShotHelper
+----------------------------
+
+saveScreenshot(java.io.File java.lang.String int int net.minecraft.client.shader.Framebuffer )
+  Unable to fully structure code
+
+
+net.minecraft.world.gen.structure.StructureOceanMonument
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.shader.ShaderGroup
+----------------------------
+
+parsePass(net.minecraft.client.renderer.texture.TextureManager com.google.gson.JsonElement )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+parseGroup(net.minecraft.client.renderer.texture.TextureManager net.minecraft.util.ResourceLocation )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [6[CATCHBLOCK]], but top level block is 2[TRYBLOCK]
+
+
+net.minecraft.world.Teleporter
+----------------------------
+
+makePortal(net.minecraft.entity.Entity )
+  Unable to fully structure code
+
+
+net.minecraft.client.gui.GuiMultiplayer
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.entity.DataWatcher
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+today.flux.module.implement.Movement.longjump.Glide
+----------------------------
+
+onEvent137(today.flux.event.MoveEvent )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+net.minecraft.client.renderer.ThreadDownloadImageData
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.renderer.ItemRenderer
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.client.renderer.chunk.VisGraph
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.item.ItemPotion
+----------------------------
+
+addInformation(net.minecraft.item.ItemStack net.minecraft.entity.player.EntityPlayer java.util.List boolean )
+  Unable to fully structure code
+getSubItems(net.minecraft.item.Item net.minecraft.creativetab.CreativeTabs java.util.List )
+  Unable to fully structure code
+
+
+net.minecraft.client.renderer.RenderGlobal
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+renderEntities(net.minecraft.entity.Entity net.minecraft.client.renderer.culling.ICamera float )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [5[DOLOOP]], but top level block is 7[UNCONDITIONALDOLOOP]
+
+
+today.flux.misc.Class3076
+----------------------------
+
+method3284(int int boolean )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [0[DOLOOP]], but top level block is 1[WHILELOOP]
+
+
+net.minecraft.entity.ai.EntityAITarget
+----------------------------
+
+continueExecuting()
+  Unable to fully structure code
+
+
+net.minecraft.item.ItemSkull
+----------------------------
+
+onItemUse(net.minecraft.item.ItemStack net.minecraft.entity.player.EntityPlayer net.minecraft.world.World net.minecraft.util.BlockPos net.minecraft.util.EnumFacing float float float )
+  Unable to fully structure code
+
+
+net.minecraft.client.gui.achievement.GuiAchievement
+----------------------------
+
+<clinit>()
+  Exception : java.lang.IllegalStateException: Invisible function parameters on a non-constructor (or reads of uninitialised local variables).
+
+
+net.minecraft.command.CommandBase
+----------------------------
+
+joinNiceString(java.lang.Object[] )
+  Unable to fully structure code
+join(java.util.List )
+  Unable to fully structure code
+
+
+net.minecraft.client.gui.GuiButtonLanguage
+----------------------------
+
+drawButton(net.minecraft.client.Minecraft int int )
+  Unable to fully structure code
