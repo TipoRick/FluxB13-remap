@@ -2,7 +2,12 @@
 
 Ремапнутая версия старого клиента Flux B13 (Minecraft 1.8.8) под имена из исходников Flux B39.11 (единое дерево `today/flux`).
 
+<img width="1919" height="1029" alt="image" src="https://github.com/user-attachments/assets/dbd65bd2-2cc0-40a9-85fa-8d1c76e29219" />
+
 ## Состав
+
+<img width="1919" height="1025" alt="image" src="https://github.com/user-attachments/assets/b826501e-fdaa-4713-a10e-9987f13ee618" />
+
 
 - `flux-b13-b39named.jar` — переименованный клиент: классы приведены к именам B39.11/MCP, 3105 классов.
 - `src/` — декомпиляция CFR (3105 `.java`).
